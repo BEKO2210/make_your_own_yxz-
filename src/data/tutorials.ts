@@ -1,6 +1,6 @@
 // Auto-generated from codecrafters-io/build-your-own-x README
 // License: CC0 (Public Domain)
-// Last updated: 2026-11-23T17:19:29.597Z
+// Last updated: 2026-11-30T18:18:10.692Z
 import type { Tutorial, Category, Language } from './types';
 
 export const tutorials: Tutorial[] = [
