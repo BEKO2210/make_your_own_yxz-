@@ -1,6 +1,6 @@
 // Auto-generated from codecrafters-io/build-your-own-x README
 // License: CC0 (Public Domain)
-// Last updated: 2026-12-15T00:26:42.677Z
+// Last updated: 2026-12-21T14:10:17.345Z
 import type { Tutorial, Category, Language } from './types';
 
 export const tutorials: Tutorial[] = [
@@ -904,7 +904,7 @@ export const tutorials: Tutorial[] = [
     "languages": [
       "Go"
     ],
-    "url": "https://www.build-redis-from-scratch.dev/",
+    "url": "https://www.build-redis-from-scratch.dev/en/introduction",
     "category": "Database",
     "categorySlug": "database",
     "domain": "build-redis-from-scratch.dev",
