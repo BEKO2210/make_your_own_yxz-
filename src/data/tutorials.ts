@@ -1,6 +1,6 @@
 // Auto-generated from codecrafters-io/build-your-own-x README
 // License: CC0 (Public Domain)
-// Last updated: 2026-12-21T14:10:17.345Z
+// Last updated: 2026-12-28T15:30:58.624Z
 import type { Tutorial, Category, Language } from './types';
 
 export const tutorials: Tutorial[] = [
@@ -1685,10 +1685,10 @@ export const tutorials: Tutorial[] = [
     "languages": [
       "JavaScript"
     ],
-    "url": "https://medium.freecodecamp.org/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e",
+    "url": "https://www.freecodecamp.org/news/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e/",
     "category": "Game",
     "categorySlug": "game",
-    "domain": "medium.freecodecamp.org",
+    "domain": "freecodecamp.org",
     "mediaType": "article"
   },
   {
